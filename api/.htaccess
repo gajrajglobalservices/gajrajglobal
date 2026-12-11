@@ -1,0 +1,8 @@
+# Only the enquiry endpoint is reachable in /api/. Config and anything else is denied.
+Options -Indexes
+<FilesMatch ".*">
+  Require all denied
+</FilesMatch>
+<Files "enquiry.php">
+  Require all granted
+</Files>

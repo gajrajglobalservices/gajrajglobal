@@ -1,0 +1,40 @@
+# Gajraj Global Services — Apache rules for static Next.js export on Hostinger
+Options -Indexes
+
+# Force HTTPS
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Legacy URLs (audit 26 Nov 2026)
+RewriteRule ^about-trusted-advisory/?$ /about/ [R=301,L,NC]
+RewriteRule ^about-us/?$ /about/ [R=301,L,NC]
+RewriteRule ^gajraj-enterprises?/?$ /enterprise/ [R=301,L,NC]
+RewriteRule ^enterprises/?$ /enterprise/ [R=301,L,NC]
+RewriteRule ^services/?$ /businesses/ [R=301,L,NC]
+RewriteRule ^our-businesses/?$ /businesses/ [R=301,L,NC]
+RewriteRule ^contact-us/?$ /contact/ [R=301,L,NC]
+
+# Prefer non-www? Leave both working; Hostinger may already alias www.
+# Trailing-slash directories are served as /path/index.html by Apache defaults.
+
+# SPA-ish 404 for missing paths
+ErrorDocument 404 /404.html
+
+# Long cache for hashed Next assets
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2?|ttf|otf|eot)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(avif|webp|png|jpg|jpeg|gif|svg|ico|mp4|webm)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(html|txt|xml)$">
+    Header set Cache-Control "public, max-age=300"
+  </FilesMatch>
+</IfModule>
+
+# Compress text
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>
