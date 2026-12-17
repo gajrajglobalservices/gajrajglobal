@@ -3,13 +3,21 @@
   "trailingSlash": true,
   "redirects": [
     { "source": "/about-trusted-advisory", "destination": "/about/", "permanent": true },
+    { "source": "/about-trusted-advisory/", "destination": "/about/", "permanent": true },
     { "source": "/about-us", "destination": "/about/", "permanent": true },
+    { "source": "/about-us/", "destination": "/about/", "permanent": true },
     { "source": "/gajraj-enterprise", "destination": "/enterprise/", "permanent": true },
+    { "source": "/gajraj-enterprise/", "destination": "/enterprise/", "permanent": true },
     { "source": "/gajraj-enterprises", "destination": "/enterprise/", "permanent": true },
+    { "source": "/gajraj-enterprises/", "destination": "/enterprise/", "permanent": true },
     { "source": "/enterprises", "destination": "/enterprise/", "permanent": true },
+    { "source": "/enterprises/", "destination": "/enterprise/", "permanent": true },
     { "source": "/services", "destination": "/businesses/", "permanent": true },
+    { "source": "/services/", "destination": "/businesses/", "permanent": true },
     { "source": "/our-businesses", "destination": "/businesses/", "permanent": true },
-    { "source": "/contact-us", "destination": "/contact/", "permanent": true }
+    { "source": "/our-businesses/", "destination": "/businesses/", "permanent": true },
+    { "source": "/contact-us", "destination": "/contact/", "permanent": true },
+    { "source": "/contact-us/", "destination": "/contact/", "permanent": true }
   ],
   "headers": [
     { "source": "/_next/static/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
