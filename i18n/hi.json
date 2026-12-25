@@ -1271,7 +1271,54 @@
     "Property & advisory": "प्रॉपर्टी एवं परामर्श",
     "Verified security": "सत्यापित सुरक्षा",
     "Workforce & facility": "वर्कफोर्स एवं फैसिलिटी",
-    "Trade & partnerships": "व्यापार एवं साझेदारी"
+    "Trade & partnerships": "व्यापार एवं साझेदारी",
+    "Full page": "पूरा पेज",
+    "Golf Course Rd": "गोल्फ कोर्स रोड",
+    "Dwarka Expy": "द्वारका एक्सप्रेसवे",
+    "New Gurugram": "न्यू गुरुग्राम",
+    "Sohna Rd": "सोहना रोड",
+    "Live Google Maps": "लाइव गूगल मैप्स",
+    "Explore 143 Gurugram sectors on live Google Maps & Satellite, with 33 HSVP plot layouts and 79 DTCP sectoral plans.": "लाइव गूगल मैप्स और सैटेलाइट पर गुरुग्राम के 143 सेक्टर देखें, 33 एचएसवीपी प्लॉट लेआउट और 79 डीटीसीपी सेक्टोरल प्लान के साथ।",
+    "Sort: Most complete": "क्रम: सर्वाधिक विस्तृत",
+    "Sort: A–Z": "क्रम: क–ज्ञ (A–Z)",
+    "Photos & films": "फोटो और वीडियो",
+    "Sector Map & Plans": "सेक्टर मैप और प्लान",
+    "Public infrastructure & DTCP master plans": "सार्वजनिक बुनियादी ढांचा और डीटीसीपी मास्टर प्लान",
+    "GMUC 2031 Plan (PDF)": "जीएमयूसी 2031 प्लान (PDF)",
+    "Official DTCP Haryana notified master plan sheet": "डीटीसीपी हरियाणा द्वारा अधिसूचित आधिकारिक मास्टर प्लान",
+    "Gurugram & Tehsils →": "गुरुग्राम और तहसीलें →",
+    "Sohna, Pataudi, Farrukhnagar & Manesar PDFs": "सोहना, पटौदी, फर्रुखनगर और मानेसर के पीडीएफ",
+    "2031 Land-Use Zones →": "2031 भूमि-उपयोग ज़ोन →",
+    "Sector-wise commercial, industrial & PSP lookup": "सेक्टर-वार वाणिज्यिक, औद्योगिक और पीएसपी जानकारी",
+    "Sector Plans & Map →": "सेक्टर प्लान और मैप →",
+    "143 sectors, 79 DTCP plans & 33 HSVP layouts": "143 सेक्टर, 79 डीटीसीपी प्लान और 33 एचएसवीपी लेआउट",
+    "Searchable project directory": "परियोजना निर्देशिका खोजें",
+    "All regions": "सभी क्षेत्र",
+    "All categories": "सभी श्रेणियाँ",
+    "Loading interactive 2031 layer…": "2031 इंटरैक्टिव लेयर लोड हो रही है…",
+    "Open on Sector Map →": "सेक्टर मैप पर देखें →",
+    "Sector Societies": "सेक्टर की सोसायटियाँ",
+    "Reset filter": "फ़िल्टर रीसेट करें",
+    "Saved": "सहेजे गए",
+    "Sector 42 on Sector Map →": "सेक्टर मैप पर सेक्टर 42 →",
+    "Official HSVP layout →": "आधिकारिक एचएसवीपी लेआउट →",
+    "DTCP Sectoral Plan (PDF) ↗": "डीटीसीपी सेक्टोरल प्लान (PDF) ↗",
+    "Corridor": "कॉरिडोर",
+    "Pick 2–3": "2–3 चुनें",
+    "Society Directory": "सोसायटी डायरेक्टरी",
+    "HSVP Plot Layouts": "एचएसवीपी प्लॉट लेआउट",
+    "Development Plans": "डेवलपमेंट प्लान",
+    "Calculators & Guides": "कैलकुलेटर और गाइड",
+    "Map & filters": "मैप और फ़िल्टर",
+    "33 official plans": "33 आधिकारिक प्लान",
+    "DTCP master plans": "डीटीसीपी मास्टर प्लान",
+    "Land-use lookup": "भूमि-उपयोग खोज",
+    "HRERA projects": "एचआरईआरए परियोजनाएँ",
+    "EMI, stamp duty": "ईएमआई, स्टाम्प ड्यूटी",
+    "Buyer guides": "खरीदार गाइड",
+    "EMI": "ईएमआई",
+    "Stamp duty": "स्टाम्प ड्यूटी",
+    "Buyer and investor tools": "खरीदार और निवेशक टूल"
   },
   "patterns": [
     {
@@ -1377,6 +1424,18 @@
     {
       "pattern": "^Image:\\s*(.+) official website$",
       "replace": "छवि: $1 की आधिकारिक वेबसाइट"
+    },
+    {
+      "pattern": "^Sector ([0-9A-Za-z]+) on Sector Map →$",
+      "replace": "सेक्टर मैप पर सेक्टर $1 →"
+    },
+    {
+      "pattern": "^Saved \\(([0-9,]+)\\)$",
+      "replace": "सहेजे गए ($1)"
+    },
+    {
+      "pattern": "^([0-9,]+) societies$",
+      "replace": "$1 सोसायटी"
     }
   ]
 }
