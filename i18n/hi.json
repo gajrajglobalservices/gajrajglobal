@@ -2188,7 +2188,35 @@
     "Indicative @ 8.5% p.a. · 5%–7% urban duty": "संकेतक @ 8.5% वार्षिक · 5%–7% शहरी स्टाम्प ड्यूटी",
     "EMI tool →": "EMI कैलकुलेटर →",
     "Stamp duty →": "स्टाम्प ड्यूटी →",
-    "Curated from official government releases and national publications for executive awareness. Not legal advice — confirm current statutory obligations with your legal or HR adviser.": "आधिकारिक सरकारी विज्ञप्तियों और राष्ट्रीय प्रकाशनों से तैयार। यह कानूनी सलाह नहीं है — कृपया अपने कानूनी या HR सलाहकार से वर्तमान वैधानिक नियमों की पुष्टि करें।"
+    "Curated from official government releases and national publications for executive awareness. Not legal advice — confirm current statutory obligations with your legal or HR adviser.": "आधिकारिक सरकारी विज्ञप्तियों और राष्ट्रीय प्रकाशनों से तैयार। यह कानूनी सलाह नहीं है — कृपया अपने कानूनी या HR सलाहकार से वर्तमान वैधानिक नियमों की पुष्टि करें।",
+    "Back to Society Directory": "सोसायटी डायरेक्टरी पर वापस जाएँ",
+    "Show more societies": "और सोसायटीज़ दिखाएँ",
+    "Clear all": "सभी हटाएँ",
+    "Clear all filters": "सभी फ़िल्टर हटा दें",
+    "All sectors": "सभी सेक्टर",
+    "All types": "सभी प्रकार",
+    "Featured first": "प्रमुख सोसायटीज़ पहले",
+    "Sector order": "सेक्टर के क्रम में",
+    "Completed": "पूर्ण",
+    "With verified rates": "सत्यापित रेट वाली",
+    "Builder floors": "बिल्डर फ़्लोर",
+    "Villas": "विला",
+    "Other homes": "अन्य आवास",
+    "Browse all societies": "सभी सोसायटीज़ देखें",
+    "No societies match": "कोई सोसायटी नहीं मिली",
+    "Society, sector or developer": "सोसायटी, सेक्टर या डेवलपर",
+    "Try a shorter name, another sector, or clear the filters. If the society is not in this edition yet, we will check it for you.": "छोटा नाम या कोई दूसरा सेक्टर आज़माएँ, या फ़िल्टर हटा दें। अगर यह सोसायटी अभी इस सूची में नहीं है, तो हम आपके लिए इसकी जानकारी जाँच देंगे।",
+    "Sector map & plans": "सेक्टर मैप और प्लान",
+    "That link did not match a society in this edition. Showing the full directory instead.": "यह लिंक इस सूची की किसी सोसायटी से मेल नहीं खाया। इसके बजाय पूरी डायरेक्टरी दिखाई जा रही है।",
+    "Search societies by name, developer or sector": "नाम, डेवलपर या सेक्टर से सोसायटी खोजें",
+    "Filter by corridor": "कॉरिडोर के अनुसार छाँटें",
+    "Filter by sector": "सेक्टर के अनुसार छाँटें",
+    "Filter by property type": "प्रॉपर्टी के प्रकार के अनुसार छाँटें",
+    "Sort societies": "सोसायटीज़ का क्रम चुनें",
+    "Filter by status": "स्थिति के अनुसार छाँटें",
+    "Sort": "क्रम",
+    "Status": "स्थिति",
+    "Society directory navigation": "सोसायटी डायरेक्टरी नेविगेशन"
   },
   "patterns": [
     {
@@ -2418,6 +2446,50 @@
     {
       "pattern": "^(\\d+)% of the property price$",
       "replace": "संपत्ति की कीमत का $1%"
+    },
+    {
+      "pattern": "^(\\d+) (society|societies) matching “(.+)” in Sector (\\S+)$",
+      "replace": "सेक्टर $4 में “$3” से मेल खाती $1 सोसायटीज़"
+    },
+    {
+      "pattern": "^(\\d+) (society|societies) matching “(.+)” on (.+)$",
+      "replace": "$4 पर “$3” से मेल खाती $1 सोसायटीज़"
+    },
+    {
+      "pattern": "^(\\d+) (society|societies) matching “(.+)”$",
+      "replace": "“$3” से मेल खाती $1 सोसायटीज़"
+    },
+    {
+      "pattern": "^(\\d+) (society|societies) in Sector (\\S+)$",
+      "replace": "सेक्टर $3 में $1 सोसायटीज़"
+    },
+    {
+      "pattern": "^(\\d+) (society|societies) on (.+)$",
+      "replace": "$3 पर $1 सोसायटीज़"
+    },
+    {
+      "pattern": "^(\\d+) society$",
+      "replace": "$1 सोसायटी"
+    },
+    {
+      "pattern": "^Showing all (\\d+) societies$",
+      "replace": "सभी $1 सोसायटीज़ दिखाई जा रही हैं"
+    },
+    {
+      "pattern": "^(\\d+) of (\\d+) in Sector (\\S+)$",
+      "replace": "सेक्टर $3 में $2 में से $1"
+    },
+    {
+      "pattern": "^Previous in Sector (\\S+)$",
+      "replace": "सेक्टर $1 में पिछली सोसायटी"
+    },
+    {
+      "pattern": "^Next in Sector (\\S+)$",
+      "replace": "सेक्टर $1 में अगली सोसायटी"
+    },
+    {
+      "pattern": "^Sector (\\S+) \\((\\d+)\\)$",
+      "replace": "सेक्टर $1 ($2)"
     }
   ],
   "Private Plotted Townships": "प्राइवेट प्लॉटेड टाउनशिप",
