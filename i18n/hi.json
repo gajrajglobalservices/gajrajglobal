@@ -1,5 +1,6 @@
 {
   "exact": {
+    "Search sector or map name": "सेक्टर या मानचित्र का नाम खोजें",
     "This website does not set advertising cookies. We use Google Analytics to understand which pages visitors use and how often they contact us by phone, WhatsApp or email, or submit an enquiry or application. Google Analytics uses cookies and receives information such as the pages visited, browser and device details. You can block these cookies in your browser settings or use Google's Analytics opt-out browser add-on.": "यह वेबसाइट विज्ञापन संबंधी कुकीज़ का उपयोग नहीं करती। हम Google Analytics की मदद से यह समझते हैं कि आगंतुक कौन-से पेज देखते हैं और कितनी बार फ़ोन, WhatsApp या ईमेल के ज़रिए हमसे संपर्क करते हैं अथवा पूछताछ या आवेदन भेजते हैं। Google Analytics कुकीज़ का उपयोग करता है और उसे देखे गए पेज, ब्राउज़र तथा डिवाइस की जानकारी मिलती है। आप अपने ब्राउज़र की सेटिंग में इन कुकीज़ को ब्लॉक कर सकते हैं या Google Analytics का ऑप्ट-आउट ब्राउज़र ऐड-ऑन इस्तेमाल कर सकते हैं।",
     "Last updated: 28 December 2026.": "अंतिम अपडेट: 28 दिसंबर 2026।",
     "Skip to content": "मुख्य सामग्री पर जाएं",
@@ -2070,7 +2071,75 @@
     "Open WhatsApp to send an enquiry": "जानकारी के लिए व्हाट्सऐप खोलें",
     "Dwarka Exp": "द्वारका एक्सप्रेसवे",
     "Approximate location within the project": "परियोजना के भीतर अनुमानित स्थान",
-    "Browse by sector": "सेक्टर के अनुसार देखें"
+    "Browse by sector": "सेक्टर के अनुसार देखें",
+    "After prepaying, I want to": "अग्रिम भुगतान के बाद आप क्या चाहेंगे?",
+    "An adjustable planning assumption. Each lender sets its own limit.": "यह योजना बनाने के लिए एक अनुमान है, जिसे आप बदल सकते हैं। हर ऋणदाता अपनी सीमा स्वयं तय करता है।",
+    "An estimate only. Your lender decides the final amount after reviewing your credit history, income, age and property. The starting figures are examples that you can change.": "यह केवल एक अनुमान है। आपका ऋणदाता आपके ऋण इतिहास, आय, आयु और संपत्ति की जाँच के बाद अंतिम राशि तय करता है। शुरुआती आँकड़े उदाहरण हैं, जिन्हें आप बदल सकते हैं।",
+    "An exact site pin has not been verified. These links search for the project by name and area.": "परियोजना की सटीक स्थिति की अभी पुष्टि नहीं हुई है। ये लिंक परियोजना के नाम और क्षेत्र के आधार पर उसे खोजते हैं।",
+    "Annual interest rate": "वार्षिक ब्याज दर",
+    "Annual or one-time prepayment": "वार्षिक या एकमुश्त अग्रिम भुगतान",
+    "Apple Maps ↗": "Apple Maps ↗",
+    "Google Maps ↗": "Google Maps ↗",
+    "Applied along with the next monthly instalment.": "अगली मासिक किस्त के साथ जोड़ा जाएगा।",
+    "Applied at the end of every 12 months.": "हर 12 महीने के अंत में जोड़ा जाएगा।",
+    "Browse property questions": "संपत्ति से जुड़े प्रश्न देखें",
+    "Calculate stamp duty": "स्टांप शुल्क की गणना करें",
+    "Co-applicant monthly income": "सह-आवेदक की मासिक आय",
+    "Current monthly EMI": "वर्तमान मासिक ईएमआई",
+    "Estimate how much you can borrow based on your income, existing EMIs and property price.": "अपनी आय, मौजूदा ईएमआई और संपत्ति की कीमत के आधार पर अनुमान लगाएँ कि आप कितना ऋण ले सकते हैं।",
+    "Estimate the interest and time saved by making monthly, annual or one-time home loan prepayments.": "गृह ऋण का मासिक, वार्षिक या एकमुश्त अग्रिम भुगतान करने से बचने वाले ब्याज और समय का अनुमान लगाएँ।",
+    "Estimate your home loan eligibility from household income, existing EMIs, loan tenure and property price.": "परिवार की आय, मौजूदा ईएमआई, ऋण की अवधि और संपत्ति की कीमत के आधार पर अपनी गृह ऋण पात्रता का अनुमान लगाएँ।",
+    "Estimated home loan eligibility": "अनुमानित गृह ऋण पात्रता",
+    "Excludes stamp duty, registration and other costs": "इसमें स्टांप शुल्क, पंजीकरण और अन्य खर्च शामिल नहीं हैं",
+    "Existing monthly EMIs": "मौजूदा मासिक ईएमआई",
+    "Extra payment every month": "हर महीने अतिरिक्त भुगतान",
+    "Extra payment every year": "हर साल अतिरिक्त भुगतान",
+    "Extra payments are made on top": "अतिरिक्त भुगतान इसके अलावा किए जाते हैं",
+    "Finish the loan sooner": "ऋण जल्दी चुकाएँ",
+    "HSVP Layout Maps": "HSVP लेआउट मानचित्र",
+    "Home Loan Eligibility Calculator": "गृह ऋण पात्रता कैलकुलेटर",
+    "Home Loan Prepayment Calculator": "गृह ऋण अग्रिम भुगतान कैलकुलेटर",
+    "Home loan eligibility calculator": "गृह ऋण पात्रता कैलकुलेटर",
+    "Home loan prepayment calculator": "गृह ऋण अग्रिम भुगतान कैलकुलेटर",
+    "Illustrative calculation at a fixed interest rate. Check your lender's terms and any applicable charges before prepaying. The starting figures are examples that you can change.": "यह स्थिर ब्याज दर पर आधारित उदाहरणात्मक गणना है। अग्रिम भुगतान से पहले अपने ऋणदाता की शर्तें और लागू शुल्क जाँच लें। शुरुआती आँकड़े उदाहरण हैं, जिन्हें आप बदल सकते हैं।",
+    "Income available for all EMIs": "सभी ईएमआई के लिए उपलब्ध आय",
+    "Interest saved": "ब्याज में बचत",
+    "Interest with prepayments": "अग्रिम भुगतान के साथ ब्याज",
+    "Limit based on income": "आय के आधार पर सीमा",
+    "Limit based on property": "संपत्ति के आधार पर सीमा",
+    "Limited by the property value": "संपत्ति के मूल्य के अनुसार सीमित",
+    "Limited by your monthly income and existing EMIs": "आपकी मासिक आय और मौजूदा ईएमआई के अनुसार सीमित",
+    "Loan interest rate": "ऋण की ब्याज दर",
+    "Loan tenure": "ऋण की अवधि",
+    "Location": "स्थान",
+    "Monthly take-home income": "मासिक शुद्ध आय",
+    "More ways to explore": "खोजने के अन्य विकल्प",
+    "One-time prepayment": "एकमुश्त अग्रिम भुगतान",
+    "Open layout maps": "लेआउट मानचित्र खोलें",
+    "Open the HSVP layout maps to find sectors and plots in Gurugram.": "गुरुग्राम के सेक्टर और प्लॉट खोजने के लिए HSVP लेआउट मानचित्र खोलें।",
+    "Outstanding loan amount": "ऋण की बकाया राशि",
+    "Own funds for the price": "खरीद के लिए अपनी आवश्यक राशि",
+    "Prepare loan documents": "ऋण के दस्तावेज़ तैयार करें",
+    "Project, developer or sector": "परियोजना, डेवलपर या सेक्टर",
+    "Property price": "संपत्ति की कीमत",
+    "Recalculated after each prepayment": "हर अग्रिम भुगतान के बाद फिर से गणना की जाती है",
+    "Reduce my monthly EMI": "मेरी मासिक ईएमआई कम करें",
+    "Registration details & sources": "पंजीकरण का विवरण और स्रोत",
+    "Remaining loan tenure": "ऋण की शेष अवधि",
+    "Search new launches": "नई परियोजनाएँ खोजें",
+    "See how extra payments reduce your interest, loan tenure or monthly EMI.": "देखें कि अतिरिक्त भुगतान से आपका ब्याज, ऋण की अवधि या मासिक ईएमआई कैसे कम होती है।",
+    "Show more projects": "और परियोजनाएँ दिखाएँ",
+    "Time saved": "समय की बचत",
+    "Time to repay": "ऋण चुकाने का समय",
+    "Total prepayments": "कुल अग्रिम भुगतान",
+    "View launches on the map": "नई परियोजनाएँ मानचित्र पर देखें",
+    "EMI at final instalment": "अंतिम किस्त के समय ईएमआई",
+    "EMI before extra payments": "अतिरिक्त भुगतान से पहले की ईएमआई",
+    "Full Dossier": "पूरी जानकारी",
+    "Request brochure": "ब्रोशर का अनुरोध करें",
+    "No projects match your search. Try another project, developer or sector.": "आपकी खोज से कोई परियोजना मेल नहीं खाती। किसी अन्य परियोजना, डेवलपर या सेक्टर को खोजें।",
+    "Clear search": "खोज हटाएँ",
+    "Verified Dossiers": "सत्यापित परियोजना विवरण"
   },
   "patterns": [
     {
@@ -2260,6 +2329,46 @@
     {
       "pattern": "^(.+) / month$",
       "replace": "$1 प्रति माह"
+    },
+    {
+      "pattern": "^Showing (\\d+) of (\\d+)$",
+      "replace": "$2 में से $1 दिखाए जा रहे हैं"
+    },
+    {
+      "pattern": "^([\\d,]+) Verified Dossiers$",
+      "replace": "$1 सत्यापित परियोजना विवरण"
+    },
+    {
+      "pattern": "^Original interest: (.+)$",
+      "replace": "मूल ब्याज: $1"
+    },
+    {
+      "pattern": "^(\\d+) years? (\\d+) months?$",
+      "replace": "$1 वर्ष $2 महीने"
+    },
+    {
+      "pattern": "^(\\d+) years?$",
+      "replace": "$1 वर्ष"
+    },
+    {
+      "pattern": "^(\\d+) months?$",
+      "replace": "$1 महीने"
+    },
+    {
+      "pattern": "^Originally (\\d+) years? (\\d+) months?$",
+      "replace": "पहले $1 वर्ष $2 महीने"
+    },
+    {
+      "pattern": "^Originally (\\d+) years?$",
+      "replace": "पहले $1 वर्ष"
+    },
+    {
+      "pattern": "^Originally (\\d+) months?$",
+      "replace": "पहले $1 महीने"
+    },
+    {
+      "pattern": "^(\\d+)% of the property price$",
+      "replace": "संपत्ति की कीमत का $1%"
     }
   ],
   "Private Plotted Townships": "प्राइवेट प्लॉटेड टाउनशिप",
@@ -2321,5 +2430,15 @@
   "Explore SPR Corridor": "एसपीआर कॉरिडोर देखें",
   "Explore New Gurugram": "न्यू गुरुग्राम देखें",
   "Explore Sohna Road": "सोहना रोड देखें",
-  "Search HUDA Layouts": "हुडा लेआउट खोजें"
+  "Search HUDA Layouts": "हुडा लेआउट खोजें",
+  "Plot-Searchable Layout": "प्लॉट-सर्च लेआउट",
+  "Official HSVP Plot Layout": "आधिकारिक HSVP प्लॉट लेआउट",
+  "Interactive Sector Map": "इंटरैक्टिव सेक्टर मानचित्र",
+  "Center on Plot": "प्लॉट पर केंद्रित करें",
+  "WhatsApp Plot Advisory": "व्हाट्सऐप प्लॉट सलाह",
+  "Full Sheet": "पूर्ण मानचित्र शीट",
+  "Official Portal": "आधिकारिक पोर्टल",
+  "Visit Official HSVP / DTCP Portal": "आधिकारिक HSVP / DTCP पोर्टल देखें",
+  "Gurugram Sectors": "गुरुग्राम सेक्टर",
+  "Interactive Sector Maps": "इंटरैक्टिव सेक्टर मानचित्र"
 }
