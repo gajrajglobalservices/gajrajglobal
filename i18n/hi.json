@@ -2048,7 +2048,29 @@
     "Total Gurugram Projects": "कुल गुरुग्राम प्रोजेक्ट्स",
     "Societies & HRERA launches": "सोसायटी और HRERA लॉन्च",
     "Golf Course Ext.": "गोल्फ कोर्स एक्सटेंशन",
-    "Corridor:": "कॉरिडोर:"
+    "Corridor:": "कॉरिडोर:",
+    "Search society, sector or builder...": "सोसाइटी, सेक्टर या बिल्डर खोजें...",
+    "View Details": "विवरण देखें",
+    "View Dossier": "पूरी जानकारी देखें",
+    "New Launch": "नया लॉन्च",
+    "Illustrative image": "केवल उदाहरण के लिए चित्र",
+    "Official film": "आधिकारिक फ़िल्म",
+    "Show map": "नक्शा दिखाएँ",
+    "Show list": "सूची दिखाएँ",
+    "List": "सूची",
+    "Remove from shortlist": "शॉर्टलिस्ट से हटाएँ",
+    "Save to shortlist": "शॉर्टलिस्ट में सहेजें",
+    "Remove from compare": "तुलना से हटाएँ",
+    "Remove from comparison": "तुलना से हटाएँ",
+    "Locate on map": "नक्शे पर देखें",
+    "Not habitable": "रहने योग्य नहीं",
+    "Not open for booking": "बुकिंग अभी शुरू नहीं हुई है",
+    "Verified new launches": "सत्यापित नए लॉन्च",
+    "Current indicative market rate": "वर्तमान अनुमानित बाज़ार दर",
+    "Open WhatsApp to send an enquiry": "जानकारी के लिए व्हाट्सऐप खोलें",
+    "Dwarka Exp": "द्वारका एक्सप्रेसवे",
+    "Approximate location within the project": "परियोजना के भीतर अनुमानित स्थान",
+    "Browse by sector": "सेक्टर के अनुसार देखें"
   },
   "patterns": [
     {
@@ -2194,6 +2216,50 @@
     {
       "pattern": "^Open (.+) on its own page$",
       "replace": "$1 को अलग पेज पर खोलें"
+    },
+    {
+      "pattern": "^([\\d,]+) verified propert(?:y|ies)$",
+      "replace": "$1 सत्यापित प्रॉपर्टी"
+    },
+    {
+      "pattern": "^All Corridors · ([\\d,]+) verified projects$",
+      "replace": "सभी कॉरिडोर · $1 सत्यापित प्रोजेक्ट"
+    },
+    {
+      "pattern": "^([\\d,]+) new launches with verified rate data$",
+      "replace": "सत्यापित दरों वाले $1 नए लॉन्च"
+    },
+    {
+      "pattern": "^Launch (.+) → Now (.+)/sq\\.ft$",
+      "replace": "लॉन्च $1 → अभी $2 प्रति वर्ग फ़ुट"
+    },
+    {
+      "pattern": "^([\\d.]+) km Metro \\(u/c\\)$",
+      "replace": "$1 किमी · निर्माणाधीन मेट्रो"
+    },
+    {
+      "pattern": "^([\\d.]+) km Metro$",
+      "replace": "$1 किमी · मेट्रो"
+    },
+    {
+      "pattern": "^★ Verified Rates \\(([\\d,]+)\\)$",
+      "replace": "★ सत्यापित दरें ($1)"
+    },
+    {
+      "pattern": "^Rates & Brochure for (.+)$",
+      "replace": "$1 की दरें और ब्रोशर"
+    },
+    {
+      "pattern": "^View details of (.+)$",
+      "replace": "$1 का विवरण देखें"
+    },
+    {
+      "pattern": "^Compare (.+)$",
+      "replace": "$1 की तुलना करें"
+    },
+    {
+      "pattern": "^(.+) / month$",
+      "replace": "$1 प्रति माह"
     }
   ],
   "Private Plotted Townships": "प्राइवेट प्लॉटेड टाउनशिप",
@@ -2202,7 +2268,7 @@
   "Interactive Map & Satellite views, official DTCP Haryana licence numbers, approved layout plan PDFs, and GIS links for Gurugram's major plotted colonies.": "गुरुग्राम की प्रमुख प्लॉटेड कॉलोनियों के लिए इंटरैक्टिव मैप व सैटेलाइट व्यू, आधिकारिक DTCP हरियाणा लाइसेंस नंबर, स्वीकृत लेआउट प्लान PDF और GIS लिंक।",
   "Integrated Townships": "इंटीग्रेटेड टाउनशिप",
   "DDJAY Plotted": "DDJAY प्लॉटेड कॉलोनियाँ",
-  "DDJAY Plotted Colony": "DDJAY प्लॉटेड कॉलोनी",
+  "DDJAY Plotted Colony": "डीडीजेएवाई प्लॉटेड कॉलोनी",
   "Private Plotted Township": "प्राइवेट प्लॉटेड टाउनशिप",
   "Official DTCP Layout PDF": "आधिकारिक DTCP लेआउट PDF",
   "DTCP GIS Map": "DTCP GIS नक्शा",
@@ -2217,5 +2283,43 @@
   "Google Maps": "Google Maps",
   "Apple Maps": "Apple Maps",
   "Site Visit": "साइट विज़िट",
-  "Directions open the verified sector location": "दिशा-निर्देश सत्यापित सेक्टर स्थान पर खुलते हैं"
+  "Directions open the verified sector location": "दिशा-निर्देश सत्यापित सेक्टर स्थान पर खुलते हैं",
+  "Interactive Buyer Tool": "इंटरैक्टिव खरीदार टूल",
+  "Gurugram Corridor & Budget Matcher": "गुरुग्राम कॉरिडोर और बजट मैचर",
+  "1. Property Type": "1. प्रॉपर्टी का प्रकार",
+  "High-Rise Apartment": "हाई-राइज़ अपार्टमेंट",
+  "Gated condominiums": "गेटेड कॉन्डोमिनियम",
+  "HUDA / HSVP Plot": "हुडा / एचएसवीपी प्लॉट",
+  "Freehold sector plots": "फ्रीहोल्ड सेक्टर प्लॉट",
+  "DTCP-licensed plots": "डीटीसीपी लाइसेंस प्राप्त प्लॉट",
+  "Independent Builder Floor": "इंडिपेंडेंट बिल्डर फ्लोर",
+  "Low-rise stilt + 4": "लो-राइज़ स्टिल्ट + 4",
+  "2. Indicative Budget Band": "2. अनुमानित बजट रेंज",
+  "Under ₹1.5 Cr": "₹1.5 करोड़ से कम",
+  "₹1.5 – ₹3 Cr": "₹1.5 – ₹3 करोड़",
+  "₹3 – ₹6 Cr": "₹3 – ₹6 करोड़",
+  "₹6 Cr+ Ultra-Luxury": "₹6 करोड़+ अल्ट्रा-लग्ज़री",
+  "3. Primary Goal": "3. मुख्य उद्देश्य",
+  "Family Self-Use": "परिवार के रहने के लिए",
+  "Schools, parks & livability": "स्कूल, पार्क और बेहतर रहन-सहन",
+  "Long-Term Growth": "दीर्घकालिक पूंजी वृद्धि",
+  "Expressway & infra upside": "एक्सप्रेसवे और इंफ्रास्ट्रक्चर से लाभ",
+  "Rental Yield & Connectivity": "किराया आय और कनेक्टिविटी",
+  "Office hubs & Metro access": "ऑफिस हब और मेट्रो के नज़दीक",
+  "Best-Fit Corridors (Indicative)": "आपके लिए उपयुक्त कॉरिडोर (अनुमानित)",
+  "Matching Verified Flagship Dossiers": "मिलान करने वाले सत्यापित प्रमुख प्रोजेक्ट्स",
+  "Get Personalized Shortlist on WhatsApp": "व्हाट्सएप पर व्यक्तिगत शॉर्टलिस्ट प्राप्त करें",
+  "Open HUDA Layout Search": "हुडा लेआउट सर्च खोलें",
+  "Open DDJAY Colonies Hub": "डीडीजेएवाई कॉलोनी हब खोलें",
+  "Try Corridor & Budget Matcher": "कॉरिडोर और बजट मैचर आज़माएँ",
+  "Unsure which Gurugram corridor fits your budget and property type?": "क्या आप तय नहीं कर पा रहे कि आपके बजट और प्रॉपर्टी प्रकार के लिए गुरुग्राम का कौन सा कॉरिडोर सबसे उपयुक्त है?",
+  "Inspect Official HUDA / HSVP Sector Layouts & Plot Boundaries": "आधिकारिक हुडा / एचएसवीपी सेक्टर लेआउट और प्लॉट सीमाएँ देखें",
+  "Explore Haryana DDJAY Policy Rules & DTCP-Licensed Plotted Colonies": "हरियाणा डीडीजेएवाई नीति नियम और डीटीसीपी लाइसेंस प्राप्त प्लॉटेड कॉलोनियाँ देखें",
+  "Explore Golf Course Road": "गोल्फ कोर्स रोड देखें",
+  "Explore Extension Road": "एक्सटेंशन रोड देखें",
+  "Explore Dwarka Expressway": "द्वारका एक्सप्रेसवे देखें",
+  "Explore SPR Corridor": "एसपीआर कॉरिडोर देखें",
+  "Explore New Gurugram": "न्यू गुरुग्राम देखें",
+  "Explore Sohna Road": "सोहना रोड देखें",
+  "Search HUDA Layouts": "हुडा लेआउट खोजें"
 }
