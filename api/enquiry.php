@@ -261,7 +261,7 @@ if ($to !== '' && $from !== '' && function_exists('mail')) {
         error_log("[gajraj-enquiry] notify mail failed for $ref");
     }
     if ($email !== '' && !empty($config['send_acknowledgement'])) {
-        $ack = "Dear $name,\n\nThank you for contacting $divName. We have received your " . ($isApp ? 'application' : 'enquiry') . " (reference $ref) and our team will call you" . ($isApp ? ' if your profile matches an opening. Registering your profile does not guarantee employment.' : ', usually within one working day.') . "\n\nGajraj Global Services Pvt. Ltd.\nServing Humanity. Building Legacy.\n";
+        $ack = "Dear $name,\n\nThank you for contacting $divName. We have received your " . ($isApp ? 'application' : 'enquiry') . " (reference $ref) and our team will call you" . ($isApp ? ' if your profile matches an opening. Registering your profile does not guarantee employment.' : ', usually within one working day.') . "\n\nGajraj Global Services Pvt. Ltd.\nServing Humanity. Crafting Legacy.\n";
         @mail($clean($email), '=?UTF-8?B?' . base64_encode("We received your " . ($isApp ? 'application' : 'enquiry') . " — $ref") . '?=', $ack, implode("\r\n", ['From: ' . $clean($from), 'Content-Type: text/plain; charset=UTF-8']));
     }
 }
