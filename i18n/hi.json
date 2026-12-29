@@ -2633,7 +2633,23 @@
     "Latest Horizon": "नवीनतम अवधि",
     "Most Recent Update": "नवीनतम अद्यतन",
     "A fresh update is ready": "नया अपडेट तैयार है",
-    "Reload latest version": "नवीनतम संस्करण रीलोड करें"
+    "Reload latest version": "नवीनतम संस्करण रीलोड करें",
+    "Verification & sources": "सत्यापन और स्रोत",
+    "Corridors & Quick Picks": "कॉरिडोर और प्रमुख विकल्प",
+    "Corridors & more": "कॉरिडोर और अन्य फ़िल्टर",
+    "Gajraj Estate · Sector Dossier": "गजराज एस्टेट · सेक्टर विवरण",
+    "Key Facts": "प्रमुख विवरण",
+    "Share": "साझा करें",
+    "Copied": "कॉपी हो गया",
+    "Night": "रात्रि दृश्य",
+    "Day": "दिन का दृश्य",
+    "Night map": "रात्रि मानचित्र",
+    "· Tap to explore": "· देखने के लिए टैप करें",
+    "Half": "आधा",
+    "Full": "पूरा",
+    "Collapse sheet": "शीट बंद करें",
+    "Expand sheet": "शीट बड़ा करें",
+    "No properties match these filters.": "इन फ़िल्टरों के अनुरूप कोई प्रॉपर्टी उपलब्ध नहीं है।"
   },
   "patterns": [
     {
