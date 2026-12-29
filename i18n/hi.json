@@ -2943,6 +2943,10 @@
     {
       "pattern": "^Sector ([0-9]+[A-Z]?) · about ([0-9.]+) km$",
       "replace": "सेक्टर $1 · लगभग $2 किमी"
+    },
+    {
+      "pattern": "^Show image (\\d+) of (\\d+)$",
+      "replace": "$2 में से चित्र $1 दिखाएँ"
     }
   ],
   "Private Plotted Townships": "प्राइवेट प्लॉटेड टाउनशिप",
