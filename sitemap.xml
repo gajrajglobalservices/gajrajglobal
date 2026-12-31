@@ -196,6 +196,7 @@
   <url><loc>https://gajrajglobalservices.com/bastion/services/pso-security-drivers/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/bastion/services/residential-society-security/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/bastion/services/retail-mall-security/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://gajrajglobalservices.com/bastion/standards/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/businesses/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/estate/developers/adani-realty/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/estate/developers/aipl/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
@@ -1271,5 +1272,6 @@
   <url><loc>https://gajrajglobalservices.com/solutions/services/manpower-staffing/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/solutions/services/property-management/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/solutions/services/stp-wtp-operators/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://gajrajglobalservices.com/solutions/standards/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gajrajglobalservices.com/privacy/</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
 </urlset>
