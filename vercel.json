@@ -3,6 +3,30 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/index.txt",
+      "has": [
+        {
+          "type": "header",
+          "key": "sec-fetch-mode",
+          "value": "navigate"
+        }
+      ],
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/:path*/index.txt",
+      "has": [
+        {
+          "type": "header",
+          "key": "sec-fetch-mode",
+          "value": "navigate"
+        }
+      ],
+      "destination": "/:path*/",
+      "permanent": false
+    },
+    {
       "source": "/about-trusted-advisory",
       "destination": "/about/",
       "permanent": true
