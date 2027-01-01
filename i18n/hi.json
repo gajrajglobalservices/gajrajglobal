@@ -7877,9 +7877,18 @@
     "GST at 1%": "जीएसटी 1%",
     "GST at 5%": "जीएसटी 5%",
     "GST at 12%": "जीएसटी 12%",
-    "Stage": "चरण"
+    "Stage": "चरण",
+    "ATS official project page": "ATS का आधिकारिक परियोजना पृष्ठ",
+    "Aura official project page": "Aura का आधिकारिक परियोजना पृष्ठ",
+    "L&T Realty official project page": "L&T Realty का आधिकारिक परियोजना पृष्ठ",
+    "Pareena official project page": "Pareena का आधिकारिक परियोजना पृष्ठ",
+    "ROF official project page": "ROF का आधिकारिक परियोजना पृष्ठ"
   },
   "patterns": [
+    {
+      "pattern": "^(.+?) official project page$",
+      "replace": "$1 का आधिकारिक परियोजना पृष्ठ"
+    },
     {
       "pattern": "^([+-]?[0-9]+([.][0-9]+)?%) since ([0-9]{4})$",
       "replace": "$3 से $1"
@@ -9689,13 +9698,54 @@
     "not yet RERA-registered": "अभी रेरा में पंजीकृत नहीं",
     "RERA-registered": "रेरा में पंजीकृत",
     "HRERA-पंजीकृत": "एचआरईआरए में पंजीकृत",
-    "project page": "का परियोजना पृष्ठ",
+    "project page": "के परियोजना पृष्ठ",
     "India": "भारत",
     "M3M India": "M3M India",
     "Adani India": "Adani India",
-    "Godrej India": "Godrej India"
+    "Godrej India": "Godrej India",
+    "HRERA Form A–H and the sources listed below": "एचआरईआरए फ़ॉर्म A–H और नीचे दिए गए स्रोत",
+    "HRERA Form A–H and the DTCP licensed-colony map": "एचआरईआरए फ़ॉर्म A–H और डीटीसीपी लाइसेंस प्राप्त कॉलोनी का नक्शा",
+    "HRERA Form A–H": "एचआरईआरए फ़ॉर्म A–H",
+    "Elaira Residences official site": "Elaira Residences की आधिकारिक वेबसाइट",
+    "Westin Residences official site": "Westin Residences की आधिकारिक वेबसाइट",
+    "Hero Homes official project site": "Hero Homes की आधिकारिक परियोजना वेबसाइट",
+    "Emaar India project page and brochure": "Emaar India के परियोजना पृष्ठ और ब्रोशर",
+    "Experion project page and brochure": "Experion के परियोजना पृष्ठ और ब्रोशर",
+    "Max Estates press releases and project page": "Max Estates की प्रेस विज्ञप्तियों और उसके परियोजना पृष्ठ",
+    "DLF press release and HRERA": "DLF की प्रेस विज्ञप्ति और एचआरईआरए",
+    "M3M project page and HRERA": "M3M के परियोजना पृष्ठ और एचआरईआरए",
+    "L&T Realty project page & HRERA Form A–H": "L&T Realty के परियोजना पृष्ठ और एचआरईआरए फ़ॉर्म A–H",
+    "trump.com and HRERA": "trump.com और एचआरईआरए"
   },
   "compositePatterns": [
+    {
+      "pattern": "^Written by Gajraj Estate from HRERA Form A–H and the sources listed below and HRERA Form A–H, checked (.+?) \\(IST\\)\\.$",
+      "replace": "Gajraj Estate ने यह जानकारी एचआरईआरए फ़ॉर्म A–H और नीचे दिए गए स्रोतों के आधार पर लिखी है; जाँच: $1 (भारतीय समय)।"
+    },
+    {
+      "pattern": "^Written by Gajraj Estate from HRERA Form A–H and HRERA Form A–H, checked (.+?) \\(IST\\)\\.$",
+      "replace": "Gajraj Estate ने यह जानकारी एचआरईआरए फ़ॉर्म A–H के आधार पर लिखी है; जाँच: $1 (भारतीय समय)।"
+    },
+    {
+      "pattern": "^Written by Gajraj Estate from HRERA Form A–H and the DTCP licensed-colony map and HRERA Form A–H, checked (.+?) \\(IST\\)\\.$",
+      "replace": "Gajraj Estate ने यह जानकारी एचआरईआरए फ़ॉर्म A–H और डीटीसीपी की लाइसेंस प्राप्त कॉलोनी के नक्शे के आधार पर लिखी है; जाँच: $1 (भारतीय समय)।"
+    },
+    {
+      "pattern": "^Written by Gajraj Estate from L&T Realty project page & HRERA Form A–H and HRERA Form A–H, checked (.+?) \\(IST\\)\\.$",
+      "replace": "Gajraj Estate ने यह जानकारी L&T Realty के परियोजना पृष्ठ और एचआरईआरए फ़ॉर्म A–H के आधार पर लिखी है; जाँच: $1 (भारतीय समय)।"
+    },
+    {
+      "pattern": "^Written by Gajraj Estate from M3M project page and HRERA and HRERA Form A–H, checked (.+?) \\(IST\\)\\.$",
+      "replace": "Gajraj Estate ने यह जानकारी M3M के परियोजना पृष्ठ और एचआरईआरए फ़ॉर्म A–H के आधार पर लिखी है; जाँच: $1 (भारतीय समय)।"
+    },
+    {
+      "pattern": "^Written by Gajraj Estate from DLF press release and HRERA and HRERA Form A–H, checked (.+?) \\(IST\\)\\.$",
+      "replace": "Gajraj Estate ने यह जानकारी DLF की प्रेस विज्ञप्ति और एचआरईआरए फ़ॉर्म A–H के आधार पर लिखी है; जाँच: $1 (भारतीय समय)।"
+    },
+    {
+      "pattern": "^Written by Gajraj Estate from trump\\.com and HRERA and HRERA Form A–H, checked (.+?) \\(IST\\)\\.$",
+      "replace": "Gajraj Estate ने यह जानकारी trump.com और एचआरईआरए फ़ॉर्म A–H के आधार पर लिखी है; जाँच: $1 (भारतीय समय)।"
+    },
     {
       "pattern": "^Swipe for all (\\d+)\\s*services$",
       "replace": "सभी $1 सेवाएँ देखने के लिए स्वाइप करें"
