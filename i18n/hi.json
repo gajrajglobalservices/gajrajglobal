@@ -6360,7 +6360,14 @@
     "Gajraj Estate Verification Standard": "गजराज एस्टेट सत्यापन मानक",
     "Need a Private Shortlist Across Sector 37C & 37D?": "क्या आपको सेक्टर 37C और 37D में निजी शॉर्टलिस्ट चाहिए?",
     "Total-Cost Comparison": "कुल लागत तुलना",
-    "Book Consultation": "परामर्श बुक करें"
+    "Book Consultation": "परामर्श बुक करें",
+    "Share briefing": "ब्रीफ़िंग साझा करें",
+    "Share view": "दृश्य साझा करें",
+    "Search headlines, sectors, HRERA…": "सुर्खियाँ, सेक्टर, HRERA खोजें…",
+    "Gurugram Sector Maps →": "गुरुग्राम सेक्टर मानचित्र →",
+    "Maps": "मानचित्र",
+    "No sectors match those filters": "इन फ़िल्टर से कोई सेक्टर मेल नहीं खाता",
+    "Try clearing a corridor or capability filter, or search by sector number such as 37D, 57, 65 or 102.": "कृपया कोई कॉरिडोर या फ़िल्टर हटाएँ, या 37D, 57, 65 या 102 जैसे सेक्टर नंबर से खोजें।"
   },
   "patterns": [
     {
